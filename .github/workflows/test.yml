@@ -13,7 +13,7 @@ jobs:
       # These are unit tests over parsing and routing logic; they import nothing
       # from the heavy runtime stack (torch, faiss, langchain, sentence-transformers),
       # so installing requirements.txt here would cost minutes and cover nothing extra.
-      - run: pip install pytest
+      - run: pip install pytest duckdb
       - run: pytest tests/ -q
         env:
           PYTHONPATH: src
