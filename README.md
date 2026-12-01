@@ -1,5 +1,7 @@
 # ProteoRag
 
+[![tests](https://github.com/JLHU2021/ProteoRag/actions/workflows/test.yml/badge.svg)](https://github.com/JLHU2021/ProteoRag/actions/workflows/test.yml)
+
 A domain-specialized retrieval-augmented generation (RAG) system for proteomics literature, with a focus on post-translational modifications (PTMs) including S-nitrosylation and arginine methylation.
 
 **Status**: 🚧 Under active development.
