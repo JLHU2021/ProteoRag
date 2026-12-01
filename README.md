@@ -1,4 +1,4 @@
-# proteomics-rag
+# ProteoRag
 
 A domain-specialized retrieval-augmented generation (RAG) system for proteomics literature, with a focus on post-translational modifications (PTMs) including S-nitrosylation and arginine methylation.
 
@@ -59,17 +59,15 @@ streamlit run app.py
 | src layout over flat | Forces proper package installation, catches import bugs early |
 | LangChain core only | Avoids heavy Agent/Chain abstractions; uses LCEL + Retriever interface |
 
-## Evaluation results
+## Evaluation
 
-| Configuration | Recall@5 | MRR | Faithfulness |
-|--------------|----------|-----|--------------|
-| Baseline (BGE + dense only) | — | — | — |
-| + PubMedBERT embedding | — | — | — |
-| + BM25 hybrid (RRF) | — | — | — |
-| + Cross-encoder rerank | — | — | — |
-| Full pipeline + SQL router | — | — | — |
+The retrieval evaluation harness is implemented (`scripts/03_run_eval.py`, computing
+Recall@k and MRR), but no evaluation set has been built yet, so there are no numbers
+to report here. A comparison table with nothing measured behind it would be worse
+than no table at all.
 
-*(Run `python scripts/03_run_eval.py` to populate with real data)*
+Building that set — roughly 30-50 PTM-focused questions with their relevant sources
+labelled by hand — is the next piece of work on this project.
 
 ## Limitations & future work
 
